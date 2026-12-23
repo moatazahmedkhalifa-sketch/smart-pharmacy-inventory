@@ -1,0 +1,202 @@
+[
+    {
+        "id": 1,
+        "name": "Paracetamol 500mg",
+        "price": 2.5,
+        "category": "Painkiller",
+        "unit": "Box",
+        "stock": 97,
+        "low_stock_threshold": 25,
+        "past_sales": [
+            41,
+            38,
+            41,
+            44,
+            33,
+            44
+        ],
+        "predicted_demand": 35,
+        "status": "In Stock",
+        "optimal_purchase": 0
+    },
+    {
+        "id": 2,
+        "name": "Amoxicillin 250mg",
+        "price": 5.0,
+        "category": "Antibiotic",
+        "unit": "Box",
+        "stock": 28,
+        "low_stock_threshold": 25,
+        "past_sales": [
+            45,
+            34,
+            35,
+            46,
+            36,
+            34
+        ],
+        "predicted_demand": 35,
+        "status": "In Stock",
+        "optimal_purchase": 32
+    },
+    {
+        "id": 3,
+        "name": "Ibuprofen 400mg",
+        "price": 3.2,
+        "category": "Painkiller",
+        "unit": "Box",
+        "stock": 121,
+        "low_stock_threshold": 25,
+        "past_sales": [
+            57,
+            65,
+            59,
+            78,
+            64,
+            67
+        ],
+        "predicted_demand": 64,
+        "status": "In Stock",
+        "optimal_purchase": 0
+    },
+    {
+        "id": 4,
+        "name": "Omeprazole 20mg",
+        "price": 8.5,
+        "category": "Antacid",
+        "unit": "Box",
+        "stock": 22,
+        "low_stock_threshold": 25,
+        "past_sales": [
+            18,
+            15,
+            18,
+            18,
+            18,
+            16
+        ],
+        "predicted_demand": 15,
+        "status": "Low Stock",
+        "optimal_purchase": 18
+    },
+    {
+        "id": 5,
+        "name": "Cetirizine 10mg",
+        "price": 4.0,
+        "category": "Antihistamine",
+        "unit": "Box",
+        "stock": 105,
+        "low_stock_threshold": 25,
+        "past_sales": [
+            16,
+            11,
+            15,
+            13,
+            13,
+            12
+        ],
+        "predicted_demand": 12,
+        "status": "Slow-Moving",
+        "optimal_purchase": 0
+    },
+    {
+        "id": 6,
+        "name": "Metformin 500mg",
+        "price": 6.0,
+        "category": "Antidiabetic",
+        "unit": "Box",
+        "stock": 95,
+        "low_stock_threshold": 25,
+        "past_sales": [
+            74,
+            56,
+            76,
+            64,
+            71,
+            58
+        ],
+        "predicted_demand": 73,
+        "status": "In Stock",
+        "optimal_purchase": 3
+    },
+    {
+        "id": 7,
+        "name": "Aspirin 75mg",
+        "price": 1.5,
+        "category": "Blood Thinner",
+        "unit": "Box",
+        "stock": 66,
+        "low_stock_threshold": 25,
+        "past_sales": [
+            25,
+            21,
+            25,
+            27,
+            30,
+            26
+        ],
+        "predicted_demand": 25,
+        "status": "In Stock",
+        "optimal_purchase": 0
+    },
+    {
+        "id": 8,
+        "name": "Vitamin C 1000mg",
+        "price": 7.0,
+        "category": "Supplement",
+        "unit": "Bottle",
+        "stock": 66,
+        "low_stock_threshold": 25,
+        "past_sales": [
+            86,
+            76,
+            62,
+            60,
+            61,
+            61
+        ],
+        "predicted_demand": 67,
+        "status": "In Stock",
+        "optimal_purchase": 26
+    },
+    {
+        "id": 9,
+        "name": "Cough Syrup",
+        "price": 5.5,
+        "category": "Syrup",
+        "unit": "Bottle",
+        "stock": 69,
+        "low_stock_threshold": 25,
+        "past_sales": [
+            38,
+            40,
+            36,
+            49,
+            52,
+            48
+        ],
+        "predicted_demand": 50,
+        "status": "In Stock",
+        "optimal_purchase": 6
+    },
+    {
+        "id": 10,
+        "name": "Bandages",
+        "price": 2.0,
+        "category": "First Aid",
+        "unit": "Pack",
+        "stock": 96,
+        "low_stock_threshold": 25,
+        "past_sales": [
+            58,
+            53,
+            62,
+            70,
+            51,
+            54
+        ],
+        "predicted_demand": 59,
+        "status": "In Stock",
+        "optimal_purchase": 0
+    }
+]
